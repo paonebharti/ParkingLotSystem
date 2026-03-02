@@ -1,4 +1,9 @@
-package main.java.com.airtribe.parkingLotSystem.entities;
+package main.java.com.airtribe.parkingLotSystem;
+
+import main.java.com.airtribe.parkingLotSystem.entities.*;
+import main.java.com.airtribe.parkingLotSystem.enums.*;
+import main.java.com.airtribe.parkingLotSystem.fee.HourlyFeeCalculator;
+import main.java.com.airtribe.parkingLotSystem.services.ParkingService;
 
 import java.util.Scanner;
 
@@ -157,7 +162,6 @@ public class Main {
     private static void printBanner() {
         System.out.println("\n╔══════════════════════════════════════╗");
         System.out.println("║      SMART PARKING LOT SYSTEM        ║");
-        System.out.println("║         Powered by Core Java         ║");
         System.out.println("╚══════════════════════════════════════╝");
     }
 
